@@ -1,0 +1,14 @@
+{
+  "name": "local/xml-to-pdf",
+  "description": "Convert XML files to PDF",
+  "type": "project",
+  "require": {
+    "php": ">=7.4",
+    "knplabs/knp-snappy": "^1.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}

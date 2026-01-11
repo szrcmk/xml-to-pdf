@@ -1,0 +1,36 @@
+# Composer
+/vendor/
+composer.lock
+
+# Logs
+/logs/
+*.log
+
+# PDF çıktıları
+/pdf/
+*.pdf
+
+# XML dosyaları (örnek dosyalar hariç)
+/xml/
+*.xml
+
+# IDE dosyaları
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Geçici dosyalar
+*.tmp
+*.temp
+*.cache
+
+# PHP
+.phpunit.result.cache
+
