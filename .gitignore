@@ -3,15 +3,18 @@
 composer.lock
 
 # Logs
-/logs/
+/logs/*
+!/logs/.gitkeep
 *.log
 
 # PDF çıktıları
-/pdf/
+/pdf/*
+!/pdf/.gitkeep
 *.pdf
 
-# XML dosyaları (örnek dosyalar hariç)
-/xml/
+# XML dosyaları
+/xml/*
+!/xml/.gitkeep
 *.xml
 
 # IDE dosyaları
